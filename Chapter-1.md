@@ -2,7 +2,7 @@ Welcome to the DC-Motor-Speed-Control- wiki!
 
 **Design of Handheld Multipurpose Cordless Drill utilizing the rotary speed control motion of a DC Motor**
 
-Chapter 1: Introduction:
+Introduction:
 1.1 Background study:
 This section of the design of a Handheld Multipurpose Cordless Drill Utilizing the rotary speed control motion of a DC Motor, looks at how rotary devices came to be; “Around 35,000 BC, Homo sapiens discovered the benefits of the application of rotary tools. This would have rudimentarily consisted of a pointed rock being spun between the hands to bore a hole through another material” (Bridgean, 2006).
 
