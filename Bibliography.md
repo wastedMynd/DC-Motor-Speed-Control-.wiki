@@ -1,0 +1,5 @@
+Bridgean, R. (2006). 1000 Inventions and Discoveries. New York: The Smithsonian. DK.
+Elliott, R. (2005, July 03). Versatile DC Motor PWM Speed Controller. (R. Elliott, Editor, & Elliott Sound Products) Retrieved September 16, 2018, from http://sound.whsites.net/appnotes/an009.htm
+Rita Bast-Pettersen, B. U.-C. (2014, February 11). Upper limb disability in Norwegian workers with hand-arm vibration (Haukeland University Hospital, Bergen, Norway). (K.-C. Nordby, Editor, & London, England ) Retrieved September 15, 2018, from ncibi: https://www.google.co.za/url?sa=t&rct=j&q=&esrc=s&source=web&cd=12&ved=2ahUKEwipwfPl-brdAhWlBcAKHTKPDiUQFjALegQIChAJ&url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fpmc%2Farticles%2FPMC3926262%2F&usg=AOvVaw1iFpOUazPoh0r8sEURk3T9
+Seale, E. (2001, November 12). DC Motors; How they work, in 4 parts. Retrieved from solarbotics: http://solarbotics.net/starting/200111_dcmotor/200111_dcmotor.html
+Tkaczyk, F. (n.d.). Making Fire with a Bow and Drill. https://www.wildernesscollege.com/bow-and-drill.html. Alderleaf Wilderness College: Nature & Wilderness Survival School, Snohomish County in the Seattle / Puget Sound Region of the Northwest.
