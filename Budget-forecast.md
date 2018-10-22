@@ -1,14 +1,1 @@
-Labour Cost
-R500,
-Material Cost
-R1500,
-Traveling Cost
-R250,
-Administrative Cost
-R300,
-Instruments for testing 
-R90,
-Language and Printing
-R120, and the
-Total
-R2535
+![](https://github.com/wastedMynd/DC-Motor-Speed-Control-/blob/master/Capture3.PNG)
