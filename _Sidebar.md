@@ -27,6 +27,6 @@
 
 Annexure
 
-* [Basic Operation](https://github.com/wastedMynd/KeylesStorageSystem-/wiki/Basic-Operation)
+* [Basic Operation](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Basic-Operation)
 * [Electronic Components](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Electronic-Components)
     
