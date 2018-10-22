@@ -17,3 +17,5 @@ It is known that manual rotary tools can cause discomfort to the wrist and other
 
 ## Define Topic as a Focused Research Title:
 Design of Handheld Multi-purpose Cordless Drill Tool utilizing the rotary Speed–Control motion of a DC Motor.
+
+For more info please goto [my site](https://sites.google.com/s/0B5kdqf5nB-cuZ1MtcDdCRk40R0U/p/0B5kdqf5nB-cuZG9PUnhMSHJBRWc/preview?authuser=2).
