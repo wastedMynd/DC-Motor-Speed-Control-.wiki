@@ -1,0 +1,1 @@
+The literature review will highlight what has already been researched in the field, pinpoint gaps and deficiencies amongst the speed control of a DC Motor; this section explores the speed control systems, the Analog signal control, PWM, Half Bridge, the PID.
