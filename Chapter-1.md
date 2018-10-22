@@ -6,7 +6,7 @@ Introduction:
 1.1 Background study:
 This section of the design of a Handheld Multipurpose Cordless Drill Utilizing the rotary speed control motion of a DC Motor, looks at how rotary devices came to be; “Around 35,000 BC, Homo sapiens discovered the benefits of the application of rotary tools. This would have rudimentarily consisted of a pointed rock being spun between the hands to bore a hole through another material” (Bridgean, 2006).
 
-
+![](https://github.com/wastedMynd/DC-Motor-Speed-Control-/blob/master/Capture2.PNG)
 Figure 1: Making Fire with a Bow and Drill  (Tkaczyk)
 
 Early rotary tools, before the discovery of electricity; required from its user some form of elbow grease effort to be applied on to the tool piece to make it spin, by making the tool spin mankind discovered another way of cultivating fire, as (Tkaczyk,2015) mentions “There is nothing quite like using a bow and drill to make your very own fire completely from scratch! Of the many ways to make primitive-style friction fires, the bow and drill is one of the most practical methods to learn. The technique works well in nearly all environments across the globe” …It would be argued that other primitive applications emerged from the discovery of the bow and drill. There are more benefits of utilizing such a tool like the Bow and drill, the one mentioned here; provides a person the ability to start a fire, but using manual rotary tools is a laborious task, to a person’s arm joints.
