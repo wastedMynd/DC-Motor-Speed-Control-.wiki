@@ -18,7 +18,7 @@
      * [Control Devices](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Control-Devices)
      * [Speed-Control-Techniques](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Speed-Control-Techniques)
 * [Simulation Model](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Simulation-Model)
-     * [Practical Model](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Practical-Model)
+* [Practical Model](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Practical-Model)
 * [Comparison and Discussion of Results](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Comparison-and-Discussion-of-Results)
 * [Project Outcome](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Project-Outcome)
 * [Recommendation](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Recommendation)
