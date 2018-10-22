@@ -6,6 +6,7 @@ As Barr mentions that Analog speed control output is linearly proportional to it
 # Pulse Width Modulation
 Static operation, of a DC Motor uses full speed operation; If less than full-speed operation is intended the switches are controlled in a PWM fashion. A PWM signal has two phases, the ‘on-time’ and the ‘off-time’ in the diagram below:
 
+![](https://github.com/wastedMynd/DC-Motor-Speed-Control-/blob/master/Capture5.PNG)
 
 **Figure 2 PWM signal**
 
