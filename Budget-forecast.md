@@ -1,17 +1,14 @@
-
-Activity
-Cost
 Labour Cost
-R500
+R500,
 Material Cost
-R1500
+R1500,
 Traveling Cost
-R250
+R250,
 Administrative Cost
-R300
+R300,
 Instruments for testing 
-R90
+R90,
 Language and Printing
-R120
+R120, and the
 Total
 R2535
