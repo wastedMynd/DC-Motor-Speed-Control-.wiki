@@ -13,8 +13,6 @@
 * [Summary](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Summary)
 
 [Chapter 2](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Chapter2)
-
-* [Design of Keyless Storage System](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Design-of-Keyless-Storage-System)
 * [Introduction](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Introduction)
 * [Literature Review](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Literature-Review)
      * [Control Devices](https://github.com/wastedMynd/DC-Motor-Speed-Control-/wiki/Control-Devices)
